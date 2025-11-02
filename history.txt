@@ -1,0 +1,24 @@
+*   097cd81 Merge branch 'hotfix' into release
+|\  
+| * 59b938f Add diff between last two commits
+| * a92c7ca Add 'hottest' line in hotfix branch
+* |   7043e8f Merge branch 'feature2'
+|\ \  
+| * | a74097e feature2 change
+* | |   ba2abce Merge branch 'feature1'
+|\ \ \  
+| |_|/  
+|/| |   
+| * | ee1600e feature1 change
+| |/  
+* | b3f2704 Add 'hetest' line to cursor.txt
+* | 5497539 Add 'test' line to cursor.txt
+|/  
+* 64fd0da add cursor.txt 5
+* c7f5c45 add cursor.txt 4
+* 46699a2 add cursor.txt 3
+| * 45656a3 Re-add 'test' line after rollback
+|/  
+* 548e773 add cursor.txt 2
+* 4079e0f add cursor.txt 1
+* 118d6ee init
